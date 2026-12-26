@@ -1,0 +1,33 @@
+{
+  "background_color": "#f6f8fc",
+  "description": "Collective Coordination / Open Agora v2 — 100% of Earth: citizen coordination, connection without payment, goals, projects by consent, groups of 100 with a guardian.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en",
+  "name": "Collective Coordination — 100% of Earth",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "CC Global",
+  "start_url": "./index.html",
+  "theme_color": "#f6f8fc",
+  "id": "./index.html?platform=global"
+}
